@@ -106,10 +106,4 @@ public class SecurityConfig {
         return source;
     }
 
-    // @Bean
-    // public UserDetailsService userDetailsService() {
-    //     UserDetails user= User.withDefaultPasswordEncoder().username("ayushi").password("ayushi@123").roles("USER").build();
-    //     UserDetails admin= User.withDefaultPasswordEncoder().username("admin").password("admin123").roles("ADMIN").build();
-    //     return new InMemoryUserDetailsManager(user, admin);
-    // }
 }
