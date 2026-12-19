@@ -44,19 +44,53 @@ BiteMenu is a full-stack web application for browsing food menus, managing shopp
 
 ## Application Screenshots
 
-<!-- Add real screenshots to the screenshots/ directory at the repository root, then remove the comment markers around the image lines below.
-### Home and Food Menu
-![BiteMenu home page](screenshots/home.png)
 
-### User Authentication
-![Login page](screenshots/login.png)
+## Application Screenshots
 
-### Shopping Cart
-![Shopping cart](screenshots/cart.png)
+### Home Page
 
-### Admin Menu Management
-![Admin menu dashboard](screenshots/admin-dashboard.png)
--->
+<img src="screenshots/home.png" alt="Home Page" width="100%"/>
+
+### Authentication
+
+| Login | Registration |
+|:---:|:---:|
+| <img src="screenshots/login.png" width="100%"/> | <img src="screenshots/register.png" width="100%"/> |
+
+### Customer Features
+
+| Category Filtering | Shopping Cart |
+|:---:|:---:|
+| <img src="screenshots/category-filter.png" width="100%"/> | <img src="screenshots/cart.png" width="100%"/> |
+
+### Admin Dashboard
+
+<img src="screenshots/admin-home.png" alt="Admin Dashboard" width="100%"/>
+
+### Admin Edit Food Menu Dashboard
+
+<img src="screenshots/admin-editDashboard.png" alt="Admin Edit Food Menu Dashboard" width="100%"/>
+
+### Food Menu Management
+
+| Add Food Item | Edit Food Item |
+|:---:|:---:|
+| <img src="screenshots/addFood.png" width="100%"/> | <img src="screenshots/admin-editFood.png" width="100%"/> |
+
+## Technical Demonstration
+
+### REST API Testing
+
+<img src="screenshots/postman.png" alt="REST API Testing using Postman" width="100%"/>
+
+### Database Schema
+
+<img src="screenshots/database-schema.png" alt="PostgreSQL Database Schema" width="100%"/>
+
+### Docker Containerization
+
+<img src="screenshots/docker.png" alt="Docker Containers" width="100%"/>
+
 
 ## System Architecture
 
