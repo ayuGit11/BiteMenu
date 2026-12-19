@@ -72,7 +72,7 @@ BiteMenu is a full-stack web application for browsing food menus, managing shopp
 
 | Add Food Item | Edit Food Item |
 |:---:|:---:|
-| <img src="screenshots/addFood.png" width="100%"/> | <img src="screenshots/admin-editFood.png" width="100%"/> |
+| <img src="screenshots/addFood.png" width="100%"/> | <img src="screenshots/editFood.png" width="100%"/> |
 
 ## Technical Demonstration
 
