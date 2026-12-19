@@ -44,9 +44,6 @@ BiteMenu is a full-stack web application for browsing food menus, managing shopp
 
 ## Application Screenshots
 
-
-## Application Screenshots
-
 ### Home Page
 
 <img src="screenshots/home.png" alt="Home Page" width="100%"/>
